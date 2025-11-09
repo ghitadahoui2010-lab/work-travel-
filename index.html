@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why Mars is the Most Interesting Planet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <canvas id="canvas3d"></canvas>
+        
+        <div id="ui-overlay">
+            <h1 id="main-title">Why Mars is the Most Interesting Planet</h1>
+            
+            <div id="content-panel" class="panel">
+                <div class="section active" data-section="0">
+                    <h2>Introduction to Mars</h2>
+                    <p>Mars is the fourth planet from the Sun. It is called the Red Planet because of its red color.</p>
+                    <p>Mars is about half the size of Earth. One day on Mars is 24 hours and 37 minutes. One year on Mars is 687 Earth days.</p>
+                    <p>Mars has two small moons called Phobos and Deimos. The planet has the largest volcano in our solar system called Olympus Mons.</p>
+                    <p>Mars is a rocky planet with a thin atmosphere. Scientists have been studying Mars for many years because it is our closest neighbor that might support life.</p>
+                </div>
+                
+                <div class="section" data-section="1">
+                    <h2>The Secrets of Mars</h2>
+                    <p>The surface of Mars is covered with red dust and rocks. This red color comes from iron oxide, which is like rust on Earth.</p>
+                    <p>Mars has huge valleys, deep canyons, and tall mountains. The Valles Marineris canyon is so big that it would stretch across the entire United States.</p>
+                    <p>The climate on Mars is very cold. The average temperature is minus 63 degrees Celsius. Mars has seasons like Earth, but they last twice as long.</p>
+                    <p>Mars has ice caps at its north and south poles. Strong dust storms can cover the entire planet and last for months. The atmosphere is very thin, made mostly of carbon dioxide.</p>
+                </div>
+                
+                <div class="section" data-section="2">
+                    <h2>The Search for Life on Mars</h2>
+                    <p>Scientists believe Mars once had liquid water on its surface. Water is essential for life as we know it.</p>
+                    <p>NASA rovers like Curiosity and Perseverance are exploring Mars right now. They are looking for signs of ancient life and studying the rocks and soil.</p>
+                    <p>Mars may have had rivers, lakes, and maybe even oceans billions of years ago. The planet was warmer and wetter in the past.</p>
+                    <p>If life existed on Mars, it was probably very small, like bacteria. Scientists are searching for fossils or chemical signs of past life. This discovery would change everything we know about life in the universe.</p>
+                </div>
+                
+                <div class="section" data-section="3">
+                    <h2>The Future: Living on Mars</h2>
+                    <p>Humans may live on Mars in the future. Space agencies and private companies are planning missions to send people to Mars.</p>
+                    <p>Living on Mars will be very challenging. We will need to bring our own air, water, and food. We will need to build special habitats to protect us from radiation and cold.</p>
+                    <p>Scientists are working on ways to make fuel and oxygen on Mars using the planet's resources. This is called living off the land.</p>
+                    <p>Mars could become a backup home for humanity. It would take about seven months to travel from Earth to Mars. The first humans might land on Mars in the 2030s or 2040s. This would be the greatest adventure in human history.</p>
+                </div>
+            </div>
+            
+            <div id="navigation">
+                <button id="prev-btn" class="nav-btn">← Previous</button>
+                <div id="progress">
+                    <span class="dot active" data-section="0"></span>
+                    <span class="dot" data-section="1"></span>
+                    <span class="dot" data-section="2"></span>
+                    <span class="dot" data-section="3"></span>
+                </div>
+                <button id="next-btn" class="nav-btn">Next →</button>
+            </div>
+            
+            <div id="instructions">
+                Click and drag to rotate Mars | Scroll to zoom
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
